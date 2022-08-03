@@ -1,1 +1,12 @@
 # Wireframes and Front End Routes 
+
+## Screenshots (from clone)
+### Login Page 
+![image](https://miro.medium.com/max/1400/1*M1-LjqeqWGHSVvoQb0IPWg.png)
+
+### Sign up Page 
+![image](https://i.ytimg.com/vi/XMwwrowjpoo/maxresdefault.jpg)
+
+### Profile Page 
+![Free-Instagram-Web-Profile-Template-1 (2)](https://user-images.githubusercontent.com/95194326/182523296-0f4d012d-8e0c-44df-bf60-9b9593e37d64.jpg)
+
