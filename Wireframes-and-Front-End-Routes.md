@@ -10,3 +10,13 @@
 ### Profile Page 
 ![Free-Instagram-Web-Profile-Template-1 (2)](https://user-images.githubusercontent.com/95194326/182523296-0f4d012d-8e0c-44df-bf60-9b9593e37d64.jpg)
 
+## Front End Routes 
+
+### Log in page 
+* ```GET /login```
+
+### Sign up page 
+* ```GET /signup```
+
+### Profile page
+* ```GET /profile```
