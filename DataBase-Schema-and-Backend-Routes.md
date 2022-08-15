@@ -80,7 +80,7 @@
  - ```/profile/<int:id>/edit```
     * Edit user by username 
 
- - ``/profile/<int:id>/profileImg/edit```
+ - ```/profile/<int:id>/profileImg/edit```
     * Edit profile Img with AWS 
 
 
