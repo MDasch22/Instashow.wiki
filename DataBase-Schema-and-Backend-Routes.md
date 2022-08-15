@@ -63,7 +63,7 @@
     * Like a post-by-post Id
 
 
-## Followers ("/unfollow/<int:userId>")
+## Followers ("/api/follows")
  - ```/follow/<int:userId>```
     * Update user following 
 
