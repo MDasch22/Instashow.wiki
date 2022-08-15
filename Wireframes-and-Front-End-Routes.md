@@ -19,4 +19,19 @@
 * ```GET /signup```
 
 ### Profile page
-* ```GET /profile```
+* ```GET /:username```
+
+### Explore page
+* ``` GET /explore/posts ```
+
+### Edit username page 
+* ``` GET /:username/edit ```
+
+### Home page 
+* ``` GET / ```
+
+### Create a new post
+* ``` GET /post/new ```
+
+### Go to single post page
+* ``` /post/:post_id ```
